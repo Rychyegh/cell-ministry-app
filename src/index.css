@@ -1,0 +1,50 @@
+:root {
+  --text: #444653;
+  --text-h: #191c1e;
+  --bg: #f7f9fc;
+  --surface: #ffffff;
+  --surface-low: #f2f4f7;
+  --surface-container: #eceef1;
+  --border: rgba(196, 197, 213, 0.35);
+  --shadow:
+    rgba(0, 32, 104, 0.08) 0 12px 24px -12px, rgba(0, 0, 0, 0.04) 0 4px 10px -4px;
+
+  --primary: #002068;
+  --primary-2: #003399;
+  --tertiary: #cca730;
+  --accent: var(--primary);
+  --accent-bg: rgba(0, 32, 104, 0.08);
+  --accent-border: rgba(0, 32, 104, 0.22);
+  --social-bg: rgba(236, 238, 241, 0.9);
+
+  --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --heading: Manrope, Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  font: 16px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 800;
+  color: var(--text-h);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
